@@ -1,0 +1,235 @@
+.background-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden; 
+}
+
+.background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.7);
+}
+/* ===== PROFIL SECTION STYLES ===== */
+.profil-section {
+    padding: 120px 0 60px;
+    min-height: 100vh;
+}
+
+.profil-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.profil-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ded3d3;
+}
+
+.profil-subtitle {
+    font-size: 1.2rem;
+    color: #000000;
+    font-weight: 500;
+}
+
+.profil-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.profil-image-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profil-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profil-info h3, .profil-skills h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #333;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact-item i {
+    width: 25px;
+    color: #6c63ff;
+    margin-right: 10px;
+}
+
+.skills-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skills-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    position: relative;
+    padding-left: 20px;
+}
+
+.skills-list li:before {
+    content: "•";
+    color: #6c63ff;
+    position: absolute;
+    left: 0;
+}
+
+.profil-content {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about-section, .education-section, .experience-section {
+    margin-bottom: 40px;
+}
+
+.about-section h2, .education-section h2, .experience-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.timeline {
+    position: relative;
+}
+
+.timeline:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #6c63ff;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.timeline-year {
+    width: 80px;
+    font-weight: 700;
+    color: #6c63ff;
+    position: relative;
+    padding-right: 20px;
+}
+
+.timeline-year:after {
+    content: '';
+    position: absolute;
+    right: -6px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #6c63ff;
+}
+
+.timeline-content {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.timeline-content h4 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.timeline-content p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* ===== RESPONSIVE STYLES ===== */
+@media (max-width: 992px) {
+    .profil-title {
+        font-size: 2.5rem;
+    }
+    
+    .profil-content {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .profil-section {
+        padding: 100px 0 40px;
+    }
+    
+    .profil-title {
+        font-size: 2rem;
+    }
+    
+    .profil-card, .profil-content {
+        padding: 20px;
+    }
+    
+    .timeline:before {
+        left: 15px;
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+    }
+    
+    .timeline-year {
+        width: 100%;
+        padding-left: 40px;
+        margin-bottom: 10px;
+    }
+    
+    .timeline-year:after {
+        left: 9px;
+        right: auto;
+    }
+    
+    .timeline-content {
+        padding-left: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .profil-image {
+        width: 150px;
+        height: 150px;
+    }
+}
